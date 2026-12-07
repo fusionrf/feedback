@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and use cases
+    url: https://github.com/fusionrf/feedback/discussions
+    about: Ask a question or share how you use FusionRF.
+  - name: Private contact
+    url: https://fusionrf.com/
+    about: For anything confidential, write to contact@fusionrf.com.

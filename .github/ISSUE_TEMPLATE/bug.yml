@@ -1,0 +1,36 @@
+name: Bug report
+description: Something on fusionrf.com or in a FusionRF result looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out confidential designs, measurement data and account details.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Website (fusionrf.com)
+        - Circuit explorer
+        - Account or sign-in
+        - MCP connection (approved test accounts)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs, if it is about a result
+      description: Frequencies, impedances, targets or component values that reproduce it.
+  - type: input
+    id: env
+    attributes:
+      label: Browser or MCP client
+      placeholder: e.g. Chrome 131 on Windows

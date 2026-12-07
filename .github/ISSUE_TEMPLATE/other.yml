@@ -1,0 +1,12 @@
+name: Other
+description: Feedback that is neither a bug nor a feature request
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out confidential designs, measurement data and account details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to tell us?
+    validations:
+      required: true

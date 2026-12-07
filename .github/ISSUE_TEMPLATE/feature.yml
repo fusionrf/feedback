@@ -1,0 +1,20 @@
+name: Feature request
+description: A circuit type, analysis, or workflow you would like FusionRF to support
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to design or check?
+      description: The RF task in your own words, e.g. band, topology, targets.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: The tools or steps you use now, and where they slow you down.
+  - type: textarea
+    id: want
+    attributes:
+      label: What would help?
